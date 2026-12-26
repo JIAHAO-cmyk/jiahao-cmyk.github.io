@@ -14,5 +14,3 @@ Personal academic homepage of Jiahao Liu, Beijing Jiaotong University.
 ## Sources
 
 - [Beijing Jiaotong University news, June 3, 2024](https://news.bjtu.edu.cn/info/1013/48344.htm)
-
-The single-page academic layout was inspired by [Mingda Liu's homepage](https://ydtlmd16.github.io/) and [AcadHomepage](https://github.com/RayeRen/acad-homepage.github.io). This site uses a standalone HTML, CSS and JavaScript implementation.
