@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 150 96" width="150" height="96" stroke="#39586a" stroke-width=".95" stroke-linecap="round" stroke-linejoin="round" fill="none">
+  <defs>
+    <linearGradient id="air" x1="0" y1="0" x2=".1" y2="1"><stop stop-color="#c9e5f2"/><stop offset="1" stop-color="#ecf6f8"/></linearGradient>
+    <linearGradient id="clay"><stop stop-color="#be8b6d"/><stop offset=".14" stop-color="#e6b58e"/><stop offset=".39" stop-color="#ffdfb7"/><stop offset=".65" stop-color="#f3c59c"/><stop offset=".91" stop-color="#c99374"/><stop offset="1" stop-color="#aa7c63"/></linearGradient>
+    <g id="tree">
+      <path d="M0 0q-7 2-8-5-7 1-6-6-6-4 0-9-3-4 3-6 2-8 8-6 4-7 10 0 7-1 7 7 5 2 3 7 5 6-2 9 2 8-7 7-3 4-8 2Z" fill="#a3c6a5" stroke="#618a81" stroke-width=".8"/>
+      <path d="M-14-13q5 2 6-5 4 6 8 3 6 1 7-8 6 3 7-1 4 3 2 7 5 5-3 8 0 8-6 6-9 7-14-3-7 0-7-7Z" fill="#69968b" stroke="none"/>
+      <path d="M0 13v-31M0-3l9-14M0-7l-10-12m10 8 4-9m0 11 8-3m-17 0-1-10" stroke-width="1.1"/>
+      <path d="M-12-22q2-5 6-4 2-5 7-3M6-13l5-5" stroke="#dce3b9" stroke-width="1.6"/>
+    </g>
+    <g id="rim">
+      <path d="M-19 2Q0 8 19 2v8Q0 15-19 10Z" fill="#476073"/>
+      <path d="M-13 7v4m6-3v4m7-4v4m7-4v4m6-5v4" stroke="#bad0d3" stroke-width=".8"/>
+      <path d="M-20 0Q-2 6 20 0l-.9 6.8Q0 12-19.1 6.8Z" fill="url(#clay)" stroke-width="1.05"/>
+      <path d="M-18 2.1Q0 7.6 18 2.1" stroke="#fff1d4" stroke-width=".85"/>
+      <path d="M-18 4.7Q0 10 18 4.7" stroke="#b88c71" stroke-width=".58"/>
+      <path d="M-14 4v2m2-2v2m15 0v2m8-3v2m3-3v2" stroke="#9e7562" stroke-width=".44"/>
+    </g>
+    <g id="tower">
+      <path d="M-11 45h22v19h-22Z" fill="#4a6574"/>
+      <path d="M-8 64v-9m8 9V54m8 10v-9" stroke="#e1bd9f" stroke-width="2.65"/>
+      <use xlink:href="#rim" transform="translate(0 45) scale(.82 1)"/>
+      <use xlink:href="#rim" transform="translate(0 36) scale(.88 1)"/>
+      <use xlink:href="#rim" transform="translate(0 27) scale(.92 1)"/>
+      <use xlink:href="#rim" transform="translate(0 18) scale(.96 1)"/>
+      <use xlink:href="#rim" transform="translate(0 9) scale(.985 1)"/>
+      <path d="M-20 0Q0-5 20 0Q1 7-20 0Z" fill="#69837c"/>
+      <path d="M-15 1q1-5 5-3 2-4 5-2 3-3 5 0 4-2 6 2 4-3 7 3Z" stroke="#688c73" fill="#91b288"/>
+      <use xlink:href="#rim"/>
+    </g>
+  </defs>
+  <path fill="url(#air)" stroke="none" d="M9 66V47q-1-18 14-19 5-16 23-12Q61-1 83 12q21-8 30 10 18-3 20 13 12 3 7 29Z"/>
+  <path d="M10 39h9q1-5 6-3 3-7 8 0h10m61-7h8q3-6 6-4 7-7 10 3h7" stroke="white" fill="white" stroke-width="1.7"/>
+  <path d="M5 83h140M15 86h29m-10 3h29m-5-3h26m8 2h34m-5-2h15" stroke="#839fac" stroke-width=".85"/>
+  <path fill="#64818d" d="M24 36h101v45H24Z"/>
+  <use xlink:href="#tower" transform="translate(36 34) scale(.85 .76)"/>
+  <use xlink:href="#tower" transform="translate(114 33) scale(.88 .77)"/>
+  <use xlink:href="#tower" transform="translate(73 30) scale(1 .81)"/>
+  <use xlink:href="#tower" transform="translate(52 23) scale(1 .92)"/>
+  <use xlink:href="#tower" transform="translate(94 18) scale(1.08 1)"/>
+  <use xlink:href="#tree" transform="translate(28 31) scale(.24 .22)"/>
+  <use xlink:href="#tree" transform="translate(98 14) scale(.22 .25)"/>
+  <use xlink:href="#tree" transform="translate(116 74) scale(.72 .65)"/>
+  <use xlink:href="#tree" transform="translate(132 70) scale(.84 1)"/>
+  <use xlink:href="#tree" transform="translate(17 69) scale(.86 1.13)"/>
+  <use xlink:href="#tree" transform="translate(33 75) scale(.57 .62)"/>
+  <path d="M3 83q-2-7 6-6 6-8 11 0 6-1 7 3 4-6 11-2 6-1 7 5Zm101 0q0-5 8-5 6-4 12 0 7-6 13-2 9 0 10 7Z" fill="#80ac91" stroke="#577e73"/>
+  <path d="M9 80q4-5 8-1m99 1 7-1m8 0 4-2" stroke="#c0d5a6"/>
+  <path d="M2 83h146" stroke-width="1.25"/>
+  <path d="M21 21q3-1 5 1 1-3 4-3m5-5q2-1 4 1 1-3 4-3m74 2q3-1 5 1 1-3 4-3" stroke-width=".84"/>
+</svg>

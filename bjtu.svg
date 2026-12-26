@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 150 96" width="150" height="96" fill="none" stroke="#39586a" stroke-width=".95" stroke-linejoin="round" stroke-linecap="round">
+  <defs>
+    <linearGradient id="air" x1="0" y1="0" x2=".1" y2="1"><stop stop-color="#c9e5f2"/><stop offset="1" stop-color="#ecf6f8"/></linearGradient>
+    <linearGradient id="stone"><stop stop-color="#b7cbd4"/><stop offset=".35" stop-color="#ebf1ed"/><stop offset="1" stop-color="#fffdf3"/></linearGradient>
+    <linearGradient id="tile" x1="0" y1="0" x2=".2" y2="1"><stop stop-color="#b5cdd1"/><stop offset=".65" stop-color="#7193a0"/><stop offset="1" stop-color="#53758a"/></linearGradient>
+    <g id="elm">
+      <path fill="#a3c6a5" stroke="#618a81" stroke-width=".7" d="M0 0q-7 2-7-4-5 0-3-7-3-5 2-7-1-7 4-6 1-6 5-5 4 0 4 6 5 1 3 7 5 3 2 7 2 6-4 7-1 3-6 2Z"/>
+      <path fill="#69968b" stroke="none" d="M-8-4q-6-7 2-10-1 7 4 4 5 1 6-9 5 1 3 7 5 4 0 7-1 6-12 5Z"/>
+      <path d="M0 8v-26M0-3l6-9m-6 6-6-8m6 4 3-5" stroke-width=".85"/>
+    </g>
+    <g id="gate">
+      <use xlink:href="#elm" transform="translate(15 70) scale(.86 1.27)"/>
+      <use xlink:href="#elm" transform="translate(5 74) scale(.53 .84)"/>
+      <!-- The outer wall slopes up towards the central gate. -->
+      <path fill="url(#stone)" d="M4 81v-9l41-29v38Z"/>
+      <path d="M3 72q22-15 39-31l3 4Q28 60 4 75Z" fill="#ebeeea"/>
+      <path fill="#88a6b4" d="M8 78v-3q14-7 30-22v25Z"/>
+      <path d="M16 77l20-17m-16 17 16-13M26 77l10-8" stroke="#dceae8" stroke-width=".8"/>
+      <!-- Ivory masonry, with cool shadows under the eaves. -->
+      <path d="M43 34h14v46H43Z" fill="#8ba9b3"/>
+      <path d="M52 36h9v44h-9Z" fill="#fefaf0"/>
+      <path d="M57 47h5v22h-5z" fill="#4d697c"/>
+      <path d="M60 49v18" stroke="#fffbec"/>
+      <path d="M31 36h23v45H31Z" fill="url(#stone)"/>
+      <path d="M32 36h22v9l-7 3v27l-3 4h-4V48l-8-2Z" fill="#adc2c8" stroke="none"/>
+      <path fill="#f8f8f0" d="M33 42h18v4H33Zm-2 33h21v7H31Z"/>
+      <path fill="#fffdf1" d="M35 46h7v29h-7Zm11 0h5v29h-5Z"/>
+      <path d="M37 49v22m11-22v22M34 77h17m-20 2h21" stroke="#8da6aa" stroke-width=".75"/>
+      <path d="M43 49v23m10-26v29" stroke-width="1.3"/>
+      <path d="M28 34h29l-3 7H32Z" fill="#68889a"/>
+      <path d="M30 38h25M35 38l1 3m5-3v3m7-3-1 3m6-3-1 3" stroke="#d6e1de" stroke-width=".82"/>
+      <!-- Hipped roof and turned-up eaves -->
+      <path d="M22 32q6 1 12-10h18q3 8 10 10l-5 4H30Z" fill="url(#tile)" stroke-width="1.25"/>
+      <path d="M32 20q9 2 21 0l-1 3H34Z" fill="#647d8d"/>
+      <path d="M34 23q-1 6-7 10m10-9-5 9m8-9-3 9m5-9v9m3-9 2 9m1-9 4 9m-1-10 6 10" stroke="#d8e5e3" stroke-width=".76"/>
+      <path d="M21 31q1 3 9 3h25q6 0 8-3m-42-2v2m42-2v2" stroke-width="1.2"/>
+      <path d="M9 81h51v2H9Z" fill="#a0b9c1"/>
+      <path d="M3 82q-2-5 3-5t4-3q3-3 7-1 3-8 8-4 5 1 3 6 6 0 6 7Z" fill="#80ac91" stroke="#577e73"/>
+      <path d="M8 81q0-4 4-3 3-4 7-1 2-6 5-4m-4 8 6-4" stroke="#c0d5a6"/>
+    </g>
+  </defs>
+  <path fill="url(#air)" stroke="none" d="M10 66V41q-1-13 14-13 6-16 22-12Q60-1 83 12q21-8 30 10 18-3 20 13 12 3 7 29Z"/>
+  <path d="M51 27h17q0-6 7-4 5-9 11 0 5-1 7 3h8M18 43h11m86-10h14" fill="white" stroke="white" stroke-width="1.7"/>
+  <path d="M33 81V56h29v6h22V50h25v31Z" fill="#d0dee0" stroke="#91afbd" stroke-width=".65"/>
+  <path d="M59 66h29m-31 5h29m-28 5h31M65 64v15m5-15v15m5-15v15m5-15v15" stroke="#91afbd"/>
+  <use xlink:href="#elm" transform="translate(68 75) scale(.59 .72)"/>
+  <use xlink:href="#elm" transform="translate(84 75) scale(.68 .91)"/>
+  <path d="M5 83h140M15 86h29m-10 3h29m-5-3h26m8 2h34m-5-2h15" stroke="#839fac" stroke-width=".85"/>
+  <use xlink:href="#gate"/>
+  <use xlink:href="#gate" transform="translate(150 0) scale(-1 1)"/>
+  <path d="M2 83h146" stroke-width="1.25"/>
+  <path d="M52 17q3-1 5 1 1-3 4-3M25 13q2-1 4 1 1-3 4-3" stroke-width=".84"/>
+</svg>
