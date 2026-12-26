@@ -36,7 +36,7 @@ ul { padding:0; list-style:none }
 :root[lang=en] body [lang=zh-CN], :root[lang=zh-CN] body [lang=en], [hidden] { display:none!important }
 :root[lang=zh-CN] { line-height:1.95 }
 :root[lang=zh-CN] h2 { font-size:26px; letter-spacing:.04em }
-:root[lang=zh-CN] .bio { text-wrap:pretty }
+:root[lang=zh-CN] .bio { text-wrap:balance }
 a { color:var(--link); text-decoration:none; text-underline-offset:.2em }
 a:hover { text-decoration:underline }
 button { appearance:none; border:0; padding:0; background:none; cursor:pointer; font:inherit; color:inherit }
@@ -97,6 +97,21 @@ h3 { font-size:18px; font-weight:600; color:var(--ink); line-height:1.45; letter
 .school img { width:100%; height:auto }
 .school p, .city { font-size:15px; color:var(--muted); margin-top:3px; line-height:1.55 }
 .city { font-size:14px; margin:0; white-space:nowrap }
+strong { color:var(--ink); font-weight:600 }
+.meetings { display:grid; gap:17px }
+.meetings li { display:grid; grid-template-columns:100px 1fr auto; align-items:baseline; column-gap:21px; line-height:1.55 }
+.meetings .when { font-size:14px; font-weight:500; color:var(--link); font-variant-numeric:tabular-nums; white-space:nowrap }
+.meetings .name { color:var(--ink); font-weight:500 }
+.meetings .where { font-size:14px; color:var(--muted); white-space:nowrap }
+@media (max-width:1100px) {
+  .meetings li { grid-template-columns:104px auto; gap:2px 17px }
+  .meetings .where { grid-column:2; font-size:13px }
+}
+@media (max-width:555px) {
+  .meetings li { grid-template-columns:1fr auto; gap:3px 10px }
+  .meetings .name { grid-area:1/1/2/3; font-size:15.5px }
+  .meetings .when { font-size:13px }
+}
 .awards { display:grid; gap:11px }
 .awards li { padding-left:19px; position:relative }
 .awards li::before { content:''; position:absolute; width:6px; height:6px; border-radius:50%; background:var(--accent); left:1px; top:.7em }
