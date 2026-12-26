@@ -50,7 +50,7 @@ button:hover { color:var(--link) }
 .out { width:14px; height:14px; stroke-width:2; margin-top:-2px }
 .wrap { width:min(1120px,90%); margin-inline:auto }
 header { background:var(--paper); border-bottom:1px solid var(--line); position:sticky; top:0; z-index:2 }
-.bar, nav, .brand, .controls, .controls button, footer a, .actions, .actions>* { display:flex; align-items:center }
+.bar, nav, .brand, .controls, .controls button, footer a { display:flex; align-items:center }
 .bar { height:var(--bar) }
 .brand { color:var(--ink); font:700 24px/1 var(--serif); letter-spacing:-.7px; gap:11px; white-space:nowrap; margin-right:auto }
 .brand svg { width:35px }
@@ -95,22 +95,8 @@ h3 { font-size:18px; font-weight:600; color:var(--ink); line-height:1.45; letter
 .school { display:grid; grid-template-columns:100px auto max-content; align-items:center; gap:21px }
 .school + .school { margin-top:20px }
 .school img { width:100%; height:auto }
-.school p, .city, .venue { font-size:15px; color:var(--muted); margin-top:3px; line-height:1.55 }
+.school p, .city { font-size:15px; color:var(--muted); margin-top:3px; line-height:1.55 }
 .city { font-size:14px; margin:0; white-space:nowrap }
-.paper { display:grid; grid-template-columns:178px minmax(0,1fr); gap:18px 24px; align-items:start }
-.figure { width:100%; height:auto; border-radius:9px; margin-top:4px; display:block }
-.paper h3 { font:700 21px/1.36 var(--serif); letter-spacing:-.22px; text-wrap:pretty }
-.authors { margin:7px 0 3px; font-size:15px; line-height:1.55 }
-strong { color:var(--ink); font-weight:600 }
-.venue { font-size:14.5px }
-time { white-space:nowrap }
-.actions { gap:20px; color:var(--link); font-weight:550; font-size:14px; margin-top:9px }
-.actions>* { gap:5px; min-height:28px }
-.actions button:hover { text-decoration:underline; text-underline-offset:.2em }
-.actions button .icon { width:15px; height:15px; stroke-width:2.2 }
-.actions [aria-expanded=true] .icon { transform:rotate(180deg) }
-#abstract { grid-column:1/-1; font-size:15px; padding:12px 18px; background:var(--tint); border-left:3px solid var(--topic) }
-.service { font-size:15px; margin-top:19px }
 .awards { display:grid; gap:11px }
 .awards li { padding-left:19px; position:relative }
 .awards li::before { content:''; position:absolute; width:6px; height:6px; border-radius:50%; background:var(--accent); left:1px; top:.7em }
@@ -126,7 +112,6 @@ footer .icon { width:16px }
   .school { grid-template-columns:88px auto; gap:1px 17px }
   .school img { grid-row:1/3 }
   .city { grid-column:2; font-size:13px }
-  .paper { grid-template-columns:140px minmax(0,1fr); gap:16px }
 }
 @media (max-height:670px) { .profile { position:static } }
 @media (max-width:920px) {
@@ -141,8 +126,6 @@ footer .icon { width:16px }
   .links { font-size:14px }
   .topics { gap:6px }
   .topics li { font-size:13px }
-  .paper { grid-template-columns:115px minmax(0,1fr) }
-  .paper h3 { font-size:19px }
   .bio { font-size:16px }
 }
 @media (max-width:780px) {
@@ -167,10 +150,8 @@ footer .icon { width:16px }
   h2, :root[lang=zh-CN] h2 { font-size:25px; margin-bottom:14px; gap:16px }
   h3 { font-size:17px }
   .school { grid-template-columns:86px auto }
-  .paper { grid-template-columns:132px minmax(0,1fr) }
   .topics { margin-top:16px }
   .topics li { padding:4px 9px }
-  .actions { flex-wrap:wrap; gap:3px 15px }
 }
 @media (max-width:555px) {
   .links { gap:4px 16px; font-size:13.5px; justify-content:flex-start }
@@ -183,12 +164,6 @@ footer .icon { width:16px }
   .school { grid-template-columns:73px auto; gap:2px 13px }
   h3 { font-size:16px }
   .school p { font-size:14px; margin:0 }
-  .paper { display:block }
-  .figure { float:right; width:95px; margin:3px 0 10px 13px }
-  .paper h3 { font-size:18.5px }
-  .actions { margin-top:7px }
-  #abstract { margin-top:10px }
-  .service { font-size:14.5px; margin-top:14px }
   .topics li { font-size:12.5px }
   .brand { font-size:20px }
   footer { font-size:13px }
@@ -200,7 +175,6 @@ footer .icon { width:16px }
   .links { font-size:13px; gap:6px 10px }
   .links li { gap:5px }
   .links .out { display:none }
-  .figure { width:77px }
 }
 @media (max-width:355px) {
   .brand { font-size:18px; gap:5px }

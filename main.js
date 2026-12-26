@@ -10,8 +10,6 @@ const language = byId("language");
 const theme = byId("theme");
 const copy = byId("copy");
 const statusText = byId("status");
-const abstract = byId("abstract");
-const expand = byId("abstract-toggle");
 
 function save(key, value) {
   try { localStorage.setItem(key, value); } catch {}
@@ -71,11 +69,6 @@ document.addEventListener("keydown", e => {
   }
 });
 header.addEventListener("focusout", e => { if (!header.contains(e.relatedTarget)) setMenu(false); });
-expand.addEventListener("click", () => {
-  abstract.hidden = !abstract.hidden;
-  expand.setAttribute("aria-expanded", String(!abstract.hidden));
-  highlight();
-});
 
 let resetStatus;
 copy.addEventListener("click", async () => {
